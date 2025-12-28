@@ -1,0 +1,23 @@
+# Fdb version 4
+["pdflatex"] 1765668191.65228 "doc_316623.tex" "doc_316623.pdf" "doc_316623" 1765668193.90361 0
+  "c:/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1760387564 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr12.tfm" 1760383315 1288 655e228510b4c2a1abe905c368440826 ""
+  "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1760381427 32722 d7379af29a190c3f453aba36302ff5a9 ""
+  "c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty" 1760388714 7984 7dbb9280f03c0a315425f1b4f35d43ee ""
+  "c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty" 1760388714 1057 525c2192b5febbd8c1f662c9468335bb ""
+  "c:/texlive/2025/texmf-dist/tex/latex/base/article.cls" 1760389352 20144 b966087dda3b194755eb460d32e2ef75 ""
+  "c:/texlive/2025/texmf-dist/tex/latex/base/size12.clo" 1760389353 8449 8dc66c6c313c8eb2d774af83bca435dd ""
+  "c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty" 1760387810 41601 9cf6c5257b1bc7af01a58859749dd37a ""
+  "c:/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty" 1760388032 2671 d9941f4bf4750e9b0603c9a2ec54693b ""
+  "c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def" 1760389274 30351 a2b09edc6c93a742566b222c33d0278e ""
+  "c:/texlive/2025/texmf-dist/web2c/texmf.cnf" 1760380821 42213 4e2ca030e8e2640502016e9e45868dcb ""
+  "c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1760405440 5574153 af86687748baf417d9e7d549313527be ""
+  "c:/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1760406592 3629009 c32a233d1933777a6b65773e732c3e7d ""
+  "c:/texlive/2025/texmf.cnf" 1760405332 713 e69b156964470283e0530f5060668171 ""
+  "doc_316623.aux" 1765668193 32 ab05033ccbb38b00a31b200ccedf8001 "pdflatex"
+  "doc_316623.tex" 1765668188 7878 14a3df355904489b2d36bdc952cf7118 ""
+  (generated)
+  "doc_316623.aux"
+  "doc_316623.log"
+  "doc_316623.pdf"
+  (rewritten before read)
